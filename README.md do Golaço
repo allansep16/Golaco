@@ -18,3 +18,7 @@ diretamente do navegador (chave de teste pública, sem necessidade de cadastro).
 npm install
 npm run dev
 ```
+
+Depois de adicionar os 3, me avisa que eu confirmo se ficou tudo certo.
+
+
